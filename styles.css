@@ -1,0 +1,52 @@
+/* Tailwind entry points - use the @tailwind directives so the CLI/PostCSS can inject the layers */
+@import "tailwindcss/preflight";
+@tailwind utilities;
+
+/* Use a CSS variable for the chestnut color */
+:root {
+  --color-chestnut: #973F29;
+}
+
+body {
+  background-color: #10172a;
+  margin: 0;
+}
+
+/* crear componentes personalizados */
+@layer components {
+  .card {
+    @apply m-10 rounded-lg bg-white px-6 py-8 shadow-xl ring-1 ring-slate-900/5;
+  }
+
+  /* variante para modo oscuro: cuando el root (.dark) esté presente */
+  .dark .card {
+    @apply bg-black;
+  }
+}
+
+/* estilos base para elementos HTML */
+@layer base {
+  h3 {
+    @apply text-base font-medium tracking-tight text-slate-900 dark:text-white;
+  }
+
+  p {
+    @apply mt-2 text-sm text-slate-500 dark:text-blue-100;
+  }
+
+  button {
+    @apply px-4 py-2 text-sm font-medium mt-8 text-blue-900 bg-blue-100 rounded-md;
+  }
+}
+
+/* utilities personalizadas */
+@layer utilities {
+  .flex-center {
+    @apply flex justify-center items-center;
+  }
+
+  /* util para usar la variable de color chestnut */
+  .text-chestnut {
+    color: var(--color-chestnut);
+  }
+}

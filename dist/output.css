@@ -1,0 +1,63 @@
+/* Minimal compiled output to provide custom components/utilities without running Tailwind build (for prototyping) */
+:root{--color-chestnut:#973F29}
+body{background-color:#10172a;margin:0}
+
+/* .card (approx of @apply m-10 rounded-lg bg-white px-6 py-8 shadow-xl ring-1 ring-slate-900/5) */
+.card{margin:2.5rem;border-radius:.5rem;background:#fff;padding:2rem 1.5rem;box-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -2px rgba(0,0,0,.05);outline:1px solid rgba(15,23,42,.05)}
+
+/* dark variant for .card */
+.dark .card{background:#000;color:#fff}
+
+/* h3 base */
+h3{font-size:1rem;font-weight:500;letter-spacing:-.01em;color:#0f172a}
+.dark h3{color:#fff}
+
+/* p base */
+p{margin-top:.5rem;font-size:.875rem;color:#6b7280}
+.dark p{color:#bfdbfe}
+
+/* button base */
+button{padding:.5rem 1rem;font-size:.875rem;font-weight:500;margin-top:2rem;color:#1e3a8a;background:#dbeafe;border-radius:.375rem}
+
+/* utilities */
+.flex-center{display:flex;justify-content:center;align-items:center}
+.text-chestnut{color:var(--color-chestnut)}
+
+/* small helpers to match some Tailwind utilities used in HTML for prototyping */
+.bg-violet-200{background-color:#c7b8ff}
+.h-10{height:2.5rem}
+.w-full{width:100%}
+.border-2{border-width:2px}
+.border-violet-600{border-color:#6d28d9}
+.rounded-md{border-radius:.375rem}
+.my-10{margin-top:2.5rem;margin-bottom:2.5rem}
+.p-6{padding:1.5rem}
+.flex{display:flex}
+.justify-center{justify-content:center}
+.items-center{align-items:center}
+.text-center{text-align:center}
+.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,monospace}
+.font-extrabold{font-weight:800}
+.text-\[30px\]{font-size:30px}
+
+/* simple grid & colors used */
+.space-x-6 > * + *{margin-left:1.5rem}
+.h-16{height:4rem}
+.w-16{width:4rem}
+.rounded-full{border-radius:9999px}
+.bg-blue-500{background-color:#3b82f6}
+.bg-orange-500{background-color:#f97316}
+.bg-green-500{background-color:#10b981}
+.grid{display:grid}
+.grid-cols-3{grid-template-columns:repeat(3,1fr)}
+.gap-2{gap:.5rem}
+.mt-2{margin-top:.5rem}
+.mx-2{margin-left:.5rem;margin-right:.5rem}
+.max-sm\:bg-amber-500{background-color:#f59e0b}
+.md\:bg-amber-700{background-color:#b45309}
+.text-white{color:#fff}
+.p-\[16px\]{padding:16px}
+.text-\[30px\]{font-size:30px}
+.bg-zinc-50{background-color:#fafafa}
+
+/* end of minimal compiled overrides */

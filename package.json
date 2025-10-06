@@ -1,0 +1,12 @@
+{
+  "name": "tailwind-demo",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "tailwindcss": "^4.1.14"
+  },
+  "scripts": {
+    "build:css": "npx tailwindcss -i ./index.css -o ./dist/output.css --minify",
+    "watch:css": "npx tailwindcss -i ./index.css -o ./dist/output.css --watch"
+  }
+}
